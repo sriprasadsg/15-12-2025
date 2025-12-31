@@ -514,7 +514,6 @@ export const AUDIT_LOGS_DATA: AuditLog[] = [
 ];
 
 export const INTEGRATIONS_DATA: Integration[] = [
-    { id: 'slack', name: 'Slack', description: 'Send real-time alerts to your Slack channels.', category: 'Collaboration', isEnabled: true, config: { webhookUrl: 'https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX', channel: '#security-alerts', severityThreshold: 'High', notificationTypes: ['alerts', 'security'] } },
     { id: 'pagerduty', name: 'PagerDuty', description: 'Trigger incidents for on-call teams.', category: 'Observability', isEnabled: false, config: { apiKey: '' } },
     { id: 'jira', name: 'Jira', description: 'Create tickets for security cases and tasks.', category: 'Ticketing', isEnabled: true, config: { apiUrl: 'https://omni.atlassian.net', apiToken: '', projectKey: 'SEC' } },
     { id: 'splunk', name: 'Splunk', description: 'Forward events and logs to your Splunk instance.', category: 'SIEM', isEnabled: false, config: {} },
