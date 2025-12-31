@@ -1559,7 +1559,6 @@ export const fetchNetworkDevices = async () => {
     try {
         const res = await authFetch(`${API_BASE}/network-devices`);
         if (res.ok) return await res.json();
-        console.error(`fetchNetworkDevices failed: ${res.status} ${res.statusText}`);
         return [];
     } catch (e) {
         console.error("Error fetching network devices", e);

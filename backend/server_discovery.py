@@ -61,6 +61,7 @@ class ServerDiscovery:
             s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
             s.connect(("8.8.8.8", 80))
             local_ip = s.getsockname()[0]
+            logging.info(f"Detected local IP: {local_ip}")
             s.close()
             # Assume /24
             base_ip = ".".join(local_ip.split(".")[:3]) + ".0/24"
@@ -123,10 +124,10 @@ class ServerDiscovery:
                     "lastSeen": datetime.utcnow().isoformat()
                 })
 
-        # Scan 1 to 20 for testing purposes
+        # Scan full /24 subnet
         # In production this should be configurable
-        scan_range = 20
-        logging.info(f"Scanning first {scan_range} IPs of {subnet} for performance...")
+        scan_range = 255
+        logging.info(f"Scanning first {scan_range} IPs of {subnet}...")
         
         for i in range(1, scan_range + 1):
             ip = f"{base_ip}.{i}"

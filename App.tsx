@@ -366,8 +366,7 @@ const App: React.FC = () => {
       setTraces(getResult(44, TRACES_DATA));
       setServiceMap(getResult(45, SERVICE_MAP_DATA));
       setThreatIntelFeed(getResult(27, THREAT_INTEL_FEED_DATA));
-      const netDevs = getResult(28, []);
-      console.log("[App] networkDevices result (index 28):", netDevs);
+      const netDevs = getResult(47, []);
       setNetworkDevices(netDevs);
       setAssetComplianceData(getResult(29, ASSET_COMPLIANCE_DATA));
 
