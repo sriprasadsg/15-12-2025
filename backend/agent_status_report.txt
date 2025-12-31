@@ -1,0 +1,24 @@
+=== AGENT STATUS REPORT ===
+Generated: 2025-12-18T18:09:37.200239+00:00
+
+Total Agents in Database: 1
+
+
+================================================================================
+Agent ID: agent-EILT0197
+Hostname: EILT0197
+Status: Offline
+Platform: Windows
+Asset ID: asset-EILT0197
+Tenant ID: tenant_exafluence
+Last Seen: 2025-12-18T10:35:25.718225+00:00
+IP Address: 192.168.90.68
+Version: 2.0.0
+Capabilities: 
+Last heartbeat: 27251.5 seconds ago
+Error parsing lastSeen: 'charmap' codec can't encode characters in position 0-1: character maps to <undefined>
+
+================================================================================
+
+Current Time: 2025-12-18T18:09:37.200239+00:00
+Offline Threshold: Last seen > 2 minutes ago
